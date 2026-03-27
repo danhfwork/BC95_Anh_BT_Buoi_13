@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/output.css" />
+  </head>
+  <body>
+    <main class="flex flex-col items-center justify-center min-h-screen">
+      <!-- Bài tập 1 -->
+      <section class="bg-white w-full max-w-5xl rounded-2xl p-10">
+        <h1 class="text-center text-5xl text-green-500 font-semibold mb-5">
+          Quản lý tuyển sinh
+        </h1>
+        <form id="form-bt1" action="" class="space-y-8">
+          <!-- Điểm chuẩn -->
+          <div>
+            <label
+              for="diemChuan"
+              class="block text-[18px] mb-2 font-medium text-gray-700"
+              >Điểm chuẩn của hội đồng thi</label
+            >
+            <input
+              id="diemChuan"
+              type="number"
+              step="0.1"
+              min="0"
+              required
+              placeholder="Vui lòng nhập điểm chuẩn..."
+              class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+            />
+          </div>
+          <!-- Diểm Thi -->
+          <div class="grid grid-cols-3 gap-8">
+            <div>
+              <label for="diemMon1">Điểm môn 1</label>
+              <input
+                id="diemMon1"
+                type="number"
+                step="0.1"
+                min="0"
+                max="10"
+                required
+                placeholder="Vui lòng nhập điểm môn 1..."
+                class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              />
+            </div>
+            <div>
+              <label for="diemMon2">Điểm môn 2</label>
+              <input
+                id="diemMon2"
+                type="number"
+                step="0.1"
+                min="0"
+                max="10"
+                required
+                placeholder="Vui lòng nhập điểm môn 2..."
+                class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              />
+            </div>
+            <div>
+              <label for="diemMon3">Điểm môn 3</label>
+              <input
+                id="diemMon3"
+                type="number"
+                step="0.1"
+                min="0"
+                max="10"
+                required
+                placeholder="Vui lòng nhập điểm môn 3..."
+                class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              />
+            </div>
+          </div>
+          <!-- Ưu tiên -->
+          <div class="grid grid-cols-2 gap-8">
+            <div>
+              <label
+                for="khuVuc"
+                class="block text-[18px] mb-2 font-medium text-gray-700"
+                >Khu vực ưu tiên</label
+              >
+              <select
+                id="khuVuc"
+                class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              >
+                <option value="X">Không Thuộc khu vực ưu tiên</option>
+                <option value="A">A: Cộng 2đ</option>
+                <option value="B">B: Cộng 1đ</option>
+                <option value="C">C: Cộng 0.5đ</option>
+              </select>
+            </div>
+            <div>
+              <label
+                for="doiTuong"
+                class="block text-[18px] mb-2 font-medium text-gray-700"
+                >Đối tượng ưu tiên</label
+              >
+              <select
+                id="doiTuong"
+                class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              >
+                <option value="0">Không Thuộc đối tượng ưu tiên</option>
+                <option value="1">1: Cộng 2.5đ</option>
+                <option value="2">2: Cộng 1.5đ</option>
+                <option value="3">3: Cộng 1đ</option>
+              </select>
+            </div>
+          </div>
+          <button
+            type="submit"
+            class="w-full rounded-2xl bg-green-500 p-5 mb-5 text-white font-bold text-2xl cursor-pointer"
+          >
+            Tính điểm & Xét tuyển
+          </button>
+        </form>
+        <!-- Trả kết quả -->
+        <div>
+          <p id="inform1" class="text-2xl font-bold mb-1"></p>
+        </div>
+      </section>
+      <!-- Bài Tập 2 -->
+      <section class="bg-white w-full max-w-5xl rounded-2xl p-10 mt-20">
+        <h1 class="text-center text-5xl text-green-500 font-semibold mb-5">
+          Tính tiền điện
+        </h1>
+        <form id="form-bt2" class="space-y-8" action="">
+          <div class="grid grid-cols-2 gap-8">
+            <div class="">
+              <label
+                for="name"
+                class="block text-[18px] mb-2 font-medium text-gray-700"
+                >Tên khách hàng</label
+              >
+              <input
+                id="name"
+                type="text"
+                required
+                placeholder="Vui lòng nhập tên khách hàng"
+                class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              />
+            </div>
+            <div>
+              <label
+                for="kw"
+                class="block text-[18px] mb-2 font-medium text-gray-700"
+                >Số kWh tiêu thụ</label
+              >
+              <input
+                type="number"
+                step="0.1"
+                required
+                id="kw"
+                placeholder="Vui lòng nhập số kWh"
+                class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              />
+            </div>
+          </div>
+          <button
+            type="submit"
+            class="w-full rounded-2xl bg-green-500 p-5 mb-5 text-white font-bold text-2xl cursor-pointer"
+          >
+            Tính tiền điện
+          </button>
+        </form>
+        <!-- Trả kết quả -->
+        <div>
+          <p id="inform2" class="text-2xl font-bold mb-1"></p>
+        </div>
+      </section>
+      <!-- Bài Tập 3 -->
+      <section class="bg-white w-full max-w-5xl rounded-2xl p-10 mt-20">
+        <h1 class="text-center text-5xl text-green-500 font-semibold mb-5">
+          Tính thuế thu nhập cá nhân
+        </h1>
+        <form id="form-bt3" class="space-y-8" action="">
+          <div>
+            <label
+              for="name3"
+              class="block text-[18px] mb-2 font-medium text-gray-700"
+              >Họ và tên</label
+            >
+            <input
+              id="name3"
+              required
+              type="text"
+              class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              placeholder="VD: Nguyễn Văn A..."
+            />
+          </div>
+          <div class="grid grid-cols-2 gap-8">
+            <div>
+              <label
+                for="income"
+                class="block text-[18px] mb-2 font-medium text-gray-700"
+                >Tổng thu nhập năm (triệu đồng)</label
+              >
+              <input
+                type="number"
+                required
+                id="income"
+                placeholder="Tổng thu nhập một năm của bạn..."
+                class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              />
+            </div>
+            <div>
+              <label
+                for="people"
+                required
+                class="block text-[18px] mb-2 font-medium text-gray-700"
+                >Số người phụ thuộc</label
+              >
+              <input
+                type="number"
+                id="people"
+                placeholder="Số người phụ thuộc..."
+                required
+                class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              />
+            </div>
+          </div>
+          <button
+            type="submit"
+            class="w-full rounded-2xl bg-green-500 p-5 mb-5 text-white font-bold text-2xl cursor-pointer"
+          >
+            Tính thuế thu nhập cá nhân
+          </button>
+        </form>
+        <!-- Trả kết quả -->
+        <div>
+          <p id="inform3" class="text-2xl font-bold mb-1"></p>
+        </div>
+      </section>
+      <!-- Bài tập 4 -->
+      <section class="bg-white w-full max-w-5xl rounded-2xl p-10 mt-20">
+        <h1 class="text-center text-5xl text-green-500 font-semibold mb-5">
+          Tính tiền cáp
+        </h1>
+        <form id="form-bt4" action="">
+          <div class="grid grid-cols-1 gap-8 mb-5">
+            <div>
+              <label
+                for="maKH"
+                class="block text-[18px] mb-2 font-medium text-gray-700"
+                >Mã KH</label
+              >
+              <input
+                id="maKH"
+                type="text"
+                required
+                placeholder="Mã Khách Hàng..."
+                class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              />
+            </div>
+            <div>
+              <label
+                for="loaiKH"
+                class="block text-[18px] mb-2 font-medium text-gray-700"
+                >Loại KH</label
+              >
+              <select
+                id="loaiKH"
+                onchange="toggleConnectInput()"
+                class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              >
+                <option value="">Chọn loại khách hàng</option>
+                <option value="ND">Nhà Dân</option>
+                <option value="DN">Doanh Nghiệp</option>
+              </select>
+            </div>
+            <div id="connection">
+              <label
+                for="soKN"
+                class="block text-[18px] mb-2 font-medium text-gray-700"
+                >Số kết nối</label
+              >
+              <input
+                id="soKN"
+                type="text"
+                required
+                placeholder="Số kết nối..."
+                class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              />
+            </div>
+            <div>
+              <label
+                for="soKenh"
+                class="block text-[18px] mb-2 font-medium text-gray-700"
+                >Số kênh</label
+              >
+              <input
+                id="soKenh"
+                type="text"
+                required
+                placeholder="Số kênh..."
+                class="w-full p-3 cursor-pointer bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              />
+            </div>
+          </div>
+          <button
+            type="submit"
+            class="w-full rounded-2xl bg-green-500 p-5 mb-5 text-white font-bold text-2xl cursor-pointer"
+          >
+            Tính tiền cáp
+          </button>
+        </form>
+        <!-- Trả kết quả -->
+        <div>
+          <p id="inform4" class="text-2xl font-bold mb-1"></p>
+        </div>
+      </section>
+    </main>
+    <script src="./main.js"></script>
+  </body>
+</html>
